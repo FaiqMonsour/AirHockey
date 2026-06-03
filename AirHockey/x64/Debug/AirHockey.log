@@ -1,0 +1,7 @@
+﻿  main.cpp
+C:\Users\pc\OneDrive\Desktop\AirHockey\AirHockey\main.cpp(409,22): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\pc\OneDrive\Desktop\AirHockey\AirHockey\main.cpp(504,78): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\pc\OneDrive\Desktop\AirHockey\AirHockey\main.cpp(613,22): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  glad.c
+LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  AirHockey.vcxproj -> C:\Users\pc\OneDrive\Desktop\AirHockey\x64\Debug\AirHockey.exe
